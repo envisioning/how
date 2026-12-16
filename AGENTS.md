@@ -10,7 +10,7 @@
 
 `envisioning/how` is Envisioning's public repository of how we work. It is the superset of our operating philosophy: `envisioning/factory` is the operational subset for software repos, while `how` explains the whole institute (philosophy, dated essays, factory architecture, installable agent skills, and the foresight method).
 
-The repository has two halves. **How we run the company:** `handbook/`, `journal/`, `factory/`, `skills/`. **How we do foresight:** `method/`, one file per chapter with frontmatter `title`, `summary` (the card line), `group` (`model` for the Envisioning model, `methods` for established methods we use) and `order` (reading order within the guide). envisioning.com/how renders both halves; `/how/method/<slug>` is each chapter. A new chapter also needs a diagram in envisioning.com (`method-visuals.tsx`). Link chapters to each other as `/how/method/<slug>`.
+The repository has two halves. **How we run the company:** `handbook/`, `journal/`, `factory/`, `skills/`. **How we do foresight:** `method/`, one file per chapter with frontmatter `title`, `summary` (the card line), `group` (`model` for the Envisioning model, `methods` for established methods we use) and `order` (reading order within the guide). envisioning.com/how renders both halves; `/how/method/<slug>` is each chapter. A new chapter also needs a diagram in envisioning.com (`method-visuals.tsx`). Link chapters to each other as `/how/method/<slug>`. A method chapter describes what we do, not the textbook: every claim traces to a recorded meeting or a delivered project, with no client names, and a method we barely use gets no chapter. A removed or renamed chapter needs a permanent redirect in envisioning.com `next.config.mjs`.
 
 ## Voice and style
 

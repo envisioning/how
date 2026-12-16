@@ -1,92 +1,33 @@
 ---
-title: "The Envisioning foresight philosophy"
-summary: "Scan, find patterns, make sense, apply: the order we work in."
+title: "Every project starts with a briefing and ends with an update"
+summary: "Brief, scan with several models, merge, assess, check, report, review, update."
 group: model
 order: 1
 ---
 
-# The Envisioning foresight philosophy
+# Every project starts with a briefing and ends with an update
 
-## Why we developed this model
+We do every foresight project in the same order. The first step is a set of questions, and the last step is the next run of the same scan.
 
-At Envisioning, we believe technology and society now change so fast that traditional foresight approaches no longer work. Organizations face too much information, unclear signals and pressure to act fast. We created this model to help teams see the future early, agree on what matters, and act with clarity in a complex world.
+## The order we work in
 
-The model brings together our experience in futures research, AI-assisted analysis, information design and long-term client partnerships. It is a clear method that any organization can repeat and adopt. Our services (signal generation, data architecture and visualization) work together. The result is foresight that scales across projects and does not stop at a one-off report.
+1. We write the briefing: what to look at, what to leave out, which time horizon, and who the work is for.
+2. Several AI models answer the same briefing, each on its own. See [horizon scanning](/how/method/horizon-scanning).
+3. Signals that say the same thing become one signal, and we count how many models found it. See [convergence](/how/method/pattern-recognition).
+4. Each signal or technology gets scores, such as impact and [readiness](/how/method/readiness-scoring). Language models fill in the first scores.
+5. A separate step opens the sources and checks that they support each claim. See [fact-checking](/how/method/fact-checking).
+6. We write a report from the scan and share the radar as a link. See [insight synthesis](/how/method/insight-synthesis).
+7. In a workshop or an expert review, people test the results and correct the scores. See [expert validation](/how/method/expert-validation).
+8. The same scan runs again on a fixed cycle. See [handover and updates](/how/method/handover-and-updates).
 
-## Guiding principles
+## The briefing
 
-- **Actionable insight.** Foresight matters for what you do with it. Predictions are not the aim. The model puts the focus on outputs you can implement.
-- **Human-centered meaning.** Data alone tells only part of the story. We frame research in narratives that speak to all stakeholders.
-- **Scalable infrastructure.** Foresight must not start from zero each time. We build architectures and workflows so that each engagement builds on the last one.
-- **Hybrid intelligence.** We combine AI signal engines with human expertise to keep the work reliable and credible.
-- **Visual clarity.** Insights drive action only when people understand them. We put interactive, intuitive interfaces in front of decision-makers.
+As a research firm we asked the same questions at the start of every project. We wrote them down, and they became the briefing that opens every scan. A model suggests first answers, and the client edits them.
 
-## What makes the model different
+A briefing takes more work than a button, and that is why it gives better results. The team has to decide what it wants before anything runs.
 
-### It connects data, narrative and strategy
+## What we got wrong
 
-Most organizations have a lot of information but no way to turn it into decisions. The model connects four stages:
+We used to describe our method in four steps: scan, find patterns, make sense, apply. That description left out the briefing at the start and the fact-check before anyone sees a result, and those are the two steps we care about most.
 
-- Large-scale [signal scanning](/how/method/horizon-scanning)
-- Detailed [pattern recognition and analysis](/how/method/pattern-recognition)
-- Narrative [insight synthesis](/how/method/insight-synthesis)
-- Guidance for [strategic implementation](/how/method/strategic-implementation)
-
-This full path, from noise to action, turns foresight from abstract analysis into operational value.
-
-### It is built for continuous use
-
-Traditional foresight happens in episodes. The model is built for:
-
-- Quarterly updates
-- Ongoing monitoring
-- Living datasets
-- Dynamic visual dashboards
-
-This builds foresight maturity in the organization over time.
-
-### It combines AI and human intelligence
-
-The model combines AI systems that use several models with human expertise, visual design and strategic interpretation. This hybrid structure holds up better over time than foresight done only by people or only by AI.
-
-### It aligns different stakeholders
-
-Design and visual clarity are core parts of the model. Our visualizations turn complexity into interfaces that support:
-
-- Faster decisions
-- Collaboration across functions
-- A shared strategic language
-- Less friction in planning cycles
-
-When teams see the same futures clearly, they plan well.
-
-### It spreads foresight across the organization
-
-Many organizations cannot spread foresight beyond a small innovation team. The model helps bring foresight to:
-
-- Strategists
-- Leadership
-- Product teams
-- Policy teams
-- Innovation units
-- Data and analytics groups
-
-Foresight then becomes part of how the organization works every day.
-
-## What this model enables
-
-- A fast, repeatable path from signals of change to strategic decisions.
-- Alignment across different stakeholder groups through a shared understanding of the main trends.
-- Foresight that you track and update over time.
-- A clear workflow from signal to action that connects your data, narrative and strategy.
-
-## Who this is for
-
-The model is for organizations that:
-
-- Track priority technologies and want foresight inside their strategy teams.
-- Work in fields that change fast, such as technology, regulation or business models.
-- Need foresight infrastructure that lasts beyond a one-time scan.
-- Value data, story and design equally as sources of strategic advantage.
-
-The model helps organizations act with clarity under uncertainty. It changes how teams understand change and make decisions.
+It also said that we apply the results. The client does that. We hand over the tool, the method and an update cycle.
