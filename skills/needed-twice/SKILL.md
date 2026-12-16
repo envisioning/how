@@ -1,0 +1,26 @@
+---
+name: needed-twice
+description: Apply Envisioning's "needed twice" standard-promotion rule and turn human draft corrections into one-line rules instead of inventing process in advance.
+---
+
+# Needed Twice
+
+Use this skill when deciding whether to add a process rule, update a house standard, or codify a repeated fix.
+
+## Core rules
+
+1. **Never invent a standard on the first occurrence.**
+   - Log a new practice as a `candidate` with the date and context where it showed up.
+   - Promote a `candidate` to a `standard` only after a second independent run genuinely needed it.
+2. **Never copy a shared standard.**
+   - If the rule already exists in an upstream repository or house standard, link to it instead of duplicating its text.
+   - If the upstream rule is wrong, propose a pull request at the source.
+3. **Turn human corrections into one-line rules.**
+   - When a human corrects a draft, PR, or generated artifact, distill the underlying preference into a single concrete line in the relevant standard (e.g., `AGENTS.md` or `/house/<standard>`).
+   - Propose the rule change explicitly and apply it only after human confirmation so the next agent does not repeat the mistake.
+
+## Output checklist
+
+- State whether this is occurrence #1 (`candidate`) or occurrence #2+ (`standard`).
+- Keep any newly proposed rule to one plain sentence.
+- Point to the single canonical file where the rule lives.

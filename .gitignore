@@ -1,0 +1,7 @@
+.DS_Store
+*.swp
+.env
+.env.*
+
+# private archaeology notes, never public
+.archaeology/
