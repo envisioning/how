@@ -30,6 +30,8 @@ Instead, split structure and geometry cleanly:
 - **SVG owns only pure vector geometry** (curves, arrows, rings, radial network nodes, pyramids). Crop each SVG's `viewBox` tightly around the geometry and apply `vectorEffect="non-scaling-stroke"` on structural lines so hairlines stay crisp at every scale.
 - **Reflow multi-column flows on small screens.** Three-stage horizontal ladders and 3-column pipelines must stack cleanly on narrow viewports.
 - **Never reflow a matrix.** A 2x2 or any grid whose meaning comes from its axes stays a grid at every width. Stacked quadrants lose the axes and stop meaning anything. On narrow screens shorten the cell text and move the Y-axis into a thin vertical column instead.
+- **Axis labels sit on what they name.** Each Y label is centred on its row and each X label on its column, inside the same grid as the cells. A label column that spans the axis captions too drifts off its row.
+- **Keep matrices squarish.** Cap a 2x2 in width (about 40rem) and centre it, with near-square cells, instead of stretching it across a wide card.
 - **Resolution at distance.** The overview shows the concept only (quadrant names, axes). The chapter page shows the full diagram with examples.
 
 ## 4. Micro-detail checklist (before shipping)
