@@ -3,7 +3,7 @@ name: editorial-diagrams
 description: Build Envisioning-style responsive information-design diagrams using Hybrid HTML + SVG, monochrome + single brand accent, transferable mental models, and disproportionate label scaling so text stays legible at every screen width.
 ---
 
-# Editorial Diagrams
+# Editorial diagrams
 
 Use this skill whenever turning text, operating principles, or research into a diagram or visual model for web pages, handbooks, or essays.
 

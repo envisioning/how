@@ -3,7 +3,7 @@ name: exit-test
 description: Write a concrete, one-sentence observable exit test for a milestone or deliverable instead of vague completion criteria or velocity metrics.
 ---
 
-# Exit Test
+# Exit test
 
 Use this skill when defining a milestone, feature spec, or project deliverable.
 
