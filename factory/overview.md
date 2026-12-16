@@ -20,7 +20,7 @@ When we study emerging technology or institutional adaptive capacity, we do not 
 
 ## Build the thin, exact tool
 
-Most small teams work inside heavy SaaS built for 500-person enterprises. Our default is the opposite: **when an off-the-shelf tool fights how we work, build the thin 20% we actually need on top of our own data.**
+Most small teams work inside heavy SaaS built for 500-person enterprises. Our default is the opposite: **when an off-the-shelf tool fights how we work, build the thin 20% we actually need on top of our own data.** We do it all the time: see [We build the tools we need, all the time](../handbook/build-our-own-tools.md).
 
 Examples from our stack:
 - **Docs:** Everything Envisioning knows in one database-backed corpus. Humans and agents write to it through an API or CLI. It has local Markdown mirrors for Obsidian and no per-folder permission walls.
