@@ -14,9 +14,7 @@ We call this machinery the factory. It builds, checks, and ships our software an
 
 ## Code is part of delivery
 
-Traditional research institutes and consultancies ship slide decks and PDFs. We work data first: code, schemas and structured data are the delivery, and a PDF or a deck is one view of that data. Clients still ask for documents, often to persuade colleagues who never saw the live tool, and we make them. They come out of the data, not instead of it.
-
-When we study emerging technology or institutional adaptive capacity, we do not ship a one-off report that goes stale the week it is sent. We ship a live research surface: queryable datasets, open visual grammars, MCP endpoints, multi-model panels (`Vox Silici`), and public forecast-grading ledgers (`Hindsight`).
+We deliver research as data, and a report or a deck is one view of it. The factory is what makes that possible: the same agents that keep our software running keep the research record current. See [We ship data, not decks](../handbook/ship-data-not-decks.md).
 
 ## Build the thin, exact tool
 
