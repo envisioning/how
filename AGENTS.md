@@ -14,7 +14,7 @@
 
 - **Plain international English.** Internal context, transcripts, and notes often arrive in Brazilian Portuguese (`pt-BR`). Translate intent cleanly into plain, direct international English.
 - **Short sentences. Concrete examples.** Avoid corporate jargon, startup clichés, and AI hype.
-- **No em dashes.** Never use em dashes (`—`) in prose. Use periods, commas, colons, or parentheses instead.
+- **No em dashes.** Never use em dashes (Unicode U+2014) in prose. Use periods, commas, colons, or parentheses instead.
 - **Envisioning first, Starlings after.** Lead with Envisioning's own operating philosophy and habits. Starlings is a separate product that grew out of them and should never be the centerpiece or punchline of an Envisioning component.
 - **Name what you count.** Never state a count (e.g. "5 org models" or "4 facets") without listing the exact items in the same place.
 - **Institutional `we`** in `README.md`, `handbook/`, and `factory/`.

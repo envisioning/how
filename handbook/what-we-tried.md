@@ -1,10 +1,10 @@
-# What we tried (and what survived)
+# We tried every org fad. Here's what stuck
 
-Most company handbooks read as if the founders woke up enlightened. Ours did not.
+Every few years a new way to organize a company arrives, and each one promises to fix how people work together. We tried many of these ideas over fifteen years. Most did not work for us as written, but each one left something behind. This page is that story.
 
-Envisioning started as a night project in 2010 and was incorporated in 2011. We have been remote since day one. At first that was a constraint, not a philosophy: we had no budget for offices. We made up for it by talking a lot and meeting whenever we could. Async work came later, when we moved the team to Slack in 2013.
+Most company handbooks read as if the founders woke up enlightened. Ours did not. Envisioning started as a night project in 2010 and was incorporated in 2011. We have been remote since day one. At first that was a constraint, not a philosophy: we had no budget for offices. We made up for it by talking a lot and meeting whenever we could. Async work came later, when we moved the team to Slack in 2013.
 
-Over fifteen years we read about, argued over, and tried many alternative ways to organize a company. A few of them we ran. Most we only borrowed from. This page records what we tried and what each left behind.
+Over those years we read about, argued over, and tried many alternative ways to organize a company. A few of them we ran. Most we only borrowed from. Here is what we tried and what each left behind.
 
 ## Ownership structures
 
@@ -12,7 +12,7 @@ We always believed that a different ownership structure could work for a researc
 
 Most of these structures did not work for us. The details of why matter less than the lesson: a structure that sounds right on paper does not by itself make a company run.
 
-**What survived:** The company is owned by the people who run it, and we have never taken outside investment. Openness of information ([open by default](open-by-default.md)) and explicit ownership of each decision ([lanes and seams](lanes-and-seams.md)) replaced the idea that nobody owns anything.
+**What survived:** The company is owned by the people who run it, and we have never taken outside investment. Two habits replaced the idea that nobody owns anything: everyone inside can read everything ([Write it down instead of meeting](open-by-default.md)), and every decision has an explicit owner ([Every piece of work has one owner](lanes-and-seams.md)).
 
 ## Holacracy
 
@@ -36,9 +36,9 @@ We completed the B Impact Assessment in 2016 and again in 2018. We did not certi
 
 In 2019 and 2020 we tried to grow through a federation of partners who would research the future of cities together on a shared platform.
 
-**What broke:** There was not enough interest, and we had no clear model for how partners would collaborate on shared research.
+**What broke:** There was not enough interest, and we had no clear model for how partners would work together on shared research.
 
-**What survived:** Partners who use our tools, and a few who think with us about strategy, instead of a federation that co-produces research. See [partnerships](partnerships.md).
+**What survived:** Partners who use our tools, and a few who think with us about strategy, instead of a federation that co-produces research. See [Grow by partners, not headcount](partnerships.md).
 
 ## Tools
 

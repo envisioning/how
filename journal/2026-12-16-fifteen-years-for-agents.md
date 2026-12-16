@@ -7,6 +7,8 @@ status: draft
 
 # Fifteen years of remote work accidentally built our agent stack
 
+Many teams that add AI agents find them stuck. The agent cannot join the call, cannot read what nobody wrote down, and cannot tell who owns what. Our agents had an easier start than that, and we did not plan it.
+
 We have been fully remote at Envisioning since the beginning. We started at night in 2010 and incorporated in 2011, the same year we published our first manifesto from London. By 2012 we worked with collaborators in London, São Paulo and New York, and we have lived on Slack since 2013.
 
 For most of those fifteen years, we were too small to write a book about how we worked. We watched Basecamp and 37signals do it brilliantly with *Signal v. Noise*, *Rework*, and *Remote*. We watched GitLab turn its operating manual into a public Git repository. We kept experimenting, quietly.

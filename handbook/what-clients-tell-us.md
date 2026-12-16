@@ -1,6 +1,8 @@
-# What clients tell us
+# Clients tell you what's broken. Listen
 
-A handbook written only by the people inside a company describes how they hope to work. This chapter records what our clients have told us about working with us: in calls, in email, and when they left.
+Your clients know things about your work that you do not. They see where it helps them and where it gets in their way. They tell you in a call, in an email, or when they leave. So we write down what they say. When the same pattern shows up in two client relationships, we change the work.
+
+A handbook written only by the people inside a company describes how they hope to work. This chapter records what our clients have told us about working with us.
 
 Links go to case studies the client published with us on [envisioning.com](https://www.envisioning.com/services/impact). Everything else is our summary of what was said, with no names. We quote a private conversation word for word only with written consent. The evidence sits in our own record.
 
@@ -10,13 +12,13 @@ Links go to case studies the client published with us on [envisioning.com](https
 
 **Speed.** The praise we hear most often is how quickly a change arrives after a request, and that the work can be redone in short cycles. One European innovation body had its radar [in its partners' hands within five months](https://www.envisioning.com/services/impact/eitm).
 
-**A tool that outlives its champion.** People change jobs. When the person who commissioned a radar leaves, the radar stays live and keeps working for the people after them: students, researchers, account managers.
+**A tool that outlives its champion.** People change jobs. When the person who commissioned a radar leaves, the radar stays live. It keeps working for the people who come after them: students, researchers, account managers.
 
-**Sources they can check.** Teams present our work to their own executives, and they want every claim to lead to a source. When sources were weak, trust broke fast. See [how we check our work](how-we-check-our-work.md).
+**Sources they can check.** Teams present our work to their own executives, and they want every claim to lead to a source. When sources were weak, trust broke fast. See [Agreement is not truth](how-we-check-our-work.md).
 
-**Design.** Almost every client comments on it, unprompted.
+**Design.** Almost every client comments on it without being asked.
 
-**A small team doing large-firm work.** Clients compare us to the large strategy consultancies they used to hire, and tell us they now get comparable work from a team our size.
+**A small team doing large-firm work.** Clients compare us to the large strategy consultancies they used to hire. They tell us they now get comparable work from a team our size.
 
 ## What frustrates them
 
@@ -34,11 +36,11 @@ Links go to case studies the client published with us on [envisioning.com](https
 
 **Procurement sets the clock.** Large companies and public institutions have vendor registration, purchase orders and budget years. Some block links to web-based offers. Our fast, link-first habits meet walls that only time and paperwork move.
 
-**Clients leave when their champion leaves.** The most common reason a relationship ends is not the quality of the work. It is that the person who bought it moves on, the team reorganizes, or the budget year closes. Clients rarely tell us more than that.
+**Clients leave when their champion leaves.** The most common reason a relationship ends is not the quality of the work. The person who bought it moves on, the team reorganizes, or the budget year closes. Clients rarely tell us more than that.
 
-**Open data makes leaving easy.** When a client leaves, they can take their data with them in an open format. We think that is right. It also means staying has to be earned every year.
+**Open data makes leaving easy.** When a client leaves, they can take their data with them in an open format. We think that is right. It also means we have to earn every year that they stay.
 
-**Self-serve needs a person.** Trial workspaces get used once and then go quiet unless someone from our side follows up.
+**Self-serve needs a person.** Trial workspaces get used once and then go quiet, unless someone from our side follows up.
 
 **A shifting offer is hard to buy.** Large institutions take many months to sign and need a fixed thing to put in a contract. When our offer changes faster than their buying cycle, our partners carry that cost in front of their clients.
 
