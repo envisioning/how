@@ -23,7 +23,7 @@ What survived all of those experiments wasn't a grand theory. It was a handful o
 - Let everyone inside read and write everything. Per-folder permissions kill wikis.
 - Split work into clear ownership lanes, and keep shared rules to a tiny floor.
 - Don't invent process in advance; a rule has to be needed twice before it becomes a standard.
-- Scale reach through sovereign partners, not headcount.
+- Scale reach through partners, not headcount.
 - Speak Portuguese internally for warmth and speed; publish in plain international English for the world.
 - Build thin, exact tools on top of our own data instead of bending bloated SaaS.
 

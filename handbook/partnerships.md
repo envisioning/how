@@ -12,7 +12,7 @@ We have never taken outside investment. The company is owned by the people who r
 
 This keeps coordination low-touch. We do not need layers of project managers to translate between people who already own their craft.
 
-## Outside: a federated network of sovereign partners
+## Outside: partners of many kinds
 
 Since our earliest years we have worked with a network of collaborators: researchers, designers, technologists and practitioners on several continents. In 2017 about 250 people had signed up to contribute, around a core of about twelve.
 
@@ -32,6 +32,6 @@ Current AI hype celebrates the *"one-person unicorn"*: a solo founder commanding
 
 Our model is different:
 
-> **A small core + AI agents for continuous machinery + a federated network of sovereign human partners.**
+> **A small core + AI agents for continuous machinery + human partners of many kinds.**
 
 Agents handle continuous scanning, synthesis, verification, transcripts, and software maintenance. Human partners bring what agents cannot: regional context, institutional trust, domain judgment, and real-world delivery.
