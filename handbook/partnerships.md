@@ -16,10 +16,10 @@ Since our earliest years we have worked with a network of collaborators: researc
 
 In 2019 and 2020 we tried to turn that network into a federation that would research the future of cities together. It did not hold. Interest was too thin, and we had no clear model for shared research.
 
-Partnership today is not one tier. Some partners use our platforms with their own clients. A few think with us about where Envisioning goes next, and that strategic exchange is worth as much to us as any sale. We name each relationship for what it is, together with the partner, instead of fitting everyone into one contract.
+Partnership today is not one tier. Some partners use our platforms with their own clients. A few think with us about where Envisioning goes next, and that strategic exchange is worth as much to us as any sale. One contract does not fit all of them.
 
 What every partnership shares:
-- **Simple agreements, clearly named.** We add legal detail only when real work needs it, but we do not leave the relationship itself undefined. An unnamed role is not neutral: it leaves people guessing where they stand.
+- **Simple agreements.** We add legal detail only when real work needs it.
 - **No exclusivity.** Partners are free to work with other platforms and organizations. We are free to work with other partners.
 - **Your clients stay yours.** Partners keep their own client relationships, method, and independent identity.
 - **Shared machinery, both ways.** Partners use Envisioning's platforms (such as `Signals`), research hubs and method with their own clients. What they learn in the field comes back into what we build. Much of what improved our tools started as a partner's request.
