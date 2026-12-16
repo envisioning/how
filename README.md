@@ -1,6 +1,6 @@
 # How Envisioning works
 
-This repository is the living record of **how [Envisioning](https://www.envisioning.com) works**: our operating philosophy, our history, our software factory, the executable skills our agents use, and the foresight methods we use with clients.
+This repository is the living record of **how [Envisioning](https://www.envisioning.com) works**: our operating philosophy, our history, our software factory, the executable skills our agents use, and how we do foresight.
 
 GitLab's Handbook proved that a company can run its culture in Git. We take that idea one step further: **`envisioning/how` is a repository that both humans and agents read, and that agents can install.**
 
@@ -19,7 +19,7 @@ Over fifteen years of working across Europe and Latin America, we read about, ar
 
 ## The two halves of this repository
 
-**How we run the company** is `handbook/`, `journal/`, `factory/` and `skills/`. **How we do foresight** is `method/`: the Envisioning model in the order we work, and the established methods we use.
+**How we run the company** is `handbook/`, `journal/`, `factory/` and `skills/`. **How we do foresight** is `method/`: one page with the steps every scan runs in Signals, the research tool we build.
 
 | Folder | What it is | Voice |
 | --- | --- | --- |
@@ -27,7 +27,7 @@ Over fifteen years of working across Europe and Latin America, we read about, ar
 | [`journal/`](journal/) | Dated essays, field notes, and archaeology. Ideas tested here graduate into `handbook/` | Signed by author |
 | [`factory/`](factory/) | Public explanation of our software factory, Starlings, and thin internal tools | Institutional (`we`) |
 | [`skills/`](skills/) | Executable `SKILL.md` packages so agents can run our practices directly | Imperative / agent-readable |
-| [`method/`](method/) | How we do foresight: the Envisioning model and the methods we use with clients | Institutional (`we`) |
+| [`method/`](method/) | How we do foresight: the steps every scan runs in Signals | Institutional (`we`) |
 
 ## How this repository changes
 
