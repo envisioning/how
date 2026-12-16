@@ -38,4 +38,4 @@ A client who tells us our work is wrong gives us the most useful feedback we wil
 
 This is the [needed twice](lanes-and-seams.md#needed-twice) rule in practice. The first complaint gave us the grading scale. The second came from a trial that ran without full verification. It showed that a client reads a demo as our work all the same.
 
-The research line that keeps our public hubs current is described in [How we keep our research current](https://www.envisioning.com/research/method). The methods behind our client work are in [Methodology](https://www.envisioning.com/methodology).
+The research line that keeps our public hubs current is described in [How we keep our research current](https://www.envisioning.com/research/method). The methods behind our client work are in [How we do foresight](https://www.envisioning.com/how#foresight).

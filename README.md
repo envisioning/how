@@ -1,6 +1,6 @@
 # How Envisioning works
 
-This repository is the living record of **how [Envisioning](https://www.envisioning.com) works**: our operating philosophy, our history, our software factory, and the executable skills our agents use.
+This repository is the living record of **how [Envisioning](https://www.envisioning.com) works**: our operating philosophy, our history, our software factory, the executable skills our agents use, and the foresight methods we use with clients.
 
 GitLab's Handbook proved that a company can run its culture in Git. We take that idea one step further: **`envisioning/how` is a repository that both humans and agents read, and that agents can install.**
 
@@ -17,7 +17,9 @@ Over fifteen years of working across Europe and Latin America, we read about, ar
 - **Code is part of delivery.** Research ships as data first: structured data, open visual grammars, MCP endpoints and living tools. A report or a slide deck is one view of that data. It is not the product.
 - **Humans and agents on the same record.** What we spent fifteen years building for a distributed human team turned out to be what hybrid teams of humans and agents need. We now run on [Starlings](https://starlings.work), a workspace built on these habits.
 
-## The four folders of this repository
+## The two halves of this repository
+
+**How we run the company** is `handbook/`, `journal/`, `factory/` and `skills/`. **How we do foresight** is `method/`: the Envisioning model in the order we work, and the established methods we use.
 
 | Folder | What it is | Voice |
 | --- | --- | --- |
@@ -25,6 +27,7 @@ Over fifteen years of working across Europe and Latin America, we read about, ar
 | [`journal/`](journal/) | Dated essays, field notes, and archaeology. Ideas tested here graduate into `handbook/` | Signed by author |
 | [`factory/`](factory/) | Public explanation of our software factory, Starlings, and thin internal tools | Institutional (`we`) |
 | [`skills/`](skills/) | Executable `SKILL.md` packages so agents can run our practices directly | Imperative / agent-readable |
+| [`method/`](method/) | How we do foresight: the Envisioning model and the methods we use with clients | Institutional (`we`) |
 
 ## How this repository changes
 
@@ -37,7 +40,7 @@ This is a working shop, not a finished book.
 
 ## License
 
-- Prose (`README.md`, `handbook/`, `journal/`, `factory/`): **CC BY 4.0**. Cite, remix, and adapt with attribution.
+- Prose (`README.md`, `handbook/`, `journal/`, `factory/`, `method/`): **CC BY 4.0**. Cite, remix, and adapt with attribution.
 - Executable skills (`skills/`): **MIT**. Install, fork, and run freely.
 
 See [LICENSE.md](LICENSE.md) for details.

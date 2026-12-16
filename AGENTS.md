@@ -8,7 +8,9 @@
 
 ## Purpose
 
-`envisioning/how` is Envisioning's public repository of how we work. It is the superset of our operating philosophy: `envisioning/factory` is the operational subset for software repos, while `how` explains the whole institute (philosophy, dated essays, factory architecture, and installable agent skills).
+`envisioning/how` is Envisioning's public repository of how we work. It is the superset of our operating philosophy: `envisioning/factory` is the operational subset for software repos, while `how` explains the whole institute (philosophy, dated essays, factory architecture, installable agent skills, and the foresight method).
+
+The repository has two halves. **How we run the company:** `handbook/`, `journal/`, `factory/`, `skills/`. **How we do foresight:** `method/`, one file per chapter with frontmatter `title`, `summary` (the card line), `group` (`model` for the Envisioning model, `methods` for established methods we use) and `order` (reading order within the guide). envisioning.com/how renders both halves; `/how/method/<slug>` is each chapter. A new chapter also needs a diagram in envisioning.com (`method-visuals.tsx`). Link chapters to each other as `/how/method/<slug>`.
 
 ## Voice and style
 
@@ -17,7 +19,7 @@
 - **No em dashes.** Never use em dashes (Unicode U+2014) in prose. Use periods, commas, colons, or parentheses instead.
 - **Envisioning first, Starlings after.** Lead with Envisioning's own operating philosophy and habits. Starlings is a separate product that grew out of them and should never be the centerpiece or punchline of an Envisioning component.
 - **Name what you count.** Never state a count (e.g. "5 org models" or "4 facets") without listing the exact items in the same place.
-- **Institutional `we`** in `README.md`, `handbook/`, and `factory/`.
+- **Institutional `we`** in `README.md`, `handbook/`, `factory/`, and `method/`.
 - **Signed by author** (e.g. `MZ`) in `journal/` posts.
 - **Real patterns only.** Never invent fake company examples. When citing Envisioning's own tools (`Starlings`, `Docs`, `Keep`, `Core`, `Hindsight`, `Signals`, `Vox Silici`), describe what actually exists.
 - **Keep factory links institutional and public.** `envisioning/how` (`factory/` and `skills/`) owns the public factory architecture and installable practices. Our private operational repo holds live repo maps, internal seams, and schedules. Never link public pages here to personal repositories (such as `michellzappa/factory`) or to private repos that return 404 to outside readers.
