@@ -10,7 +10,9 @@ We call this machinery the factory. It builds, checks, and ships our software an
 2. **One tracker for intake.** Tasks, issues, and research updates come in through explicit lifecycle labels (`needs-triage`, `ready-for-agent`, `ready-for-human`, `needs-decision`, `blocked`).
 3. **Scheduled runs and human gates.** A lane can turn on scheduled runs that triage, implement, run quality gates and leave a morning report. Most lanes run on request. In human-gated lanes, agents open pull requests and never merge or deploy.
 4. **Agents join as teammates.** In Starlings, an agent is not a sidebar chatbot. It joins as a workspace member, gets scoped tokens (optionally limited to one subtree), and writes under both the owning human's name and the agent's name.
-5. **Exit tests close milestones.** A milestone is done when a person runs its one-sentence exit test against the live system and sees that it works.
+5. **Reversibility tiers govern decisions.** Work is split into three tiers: Tier 0 (reversible internal work: build, verify, ship and close automatically), Tier 1 (reversible visible work: pick the best default, verify, ship with auto-revert, log in the digest with a 7-day veto window), and Tier 2 (irreversible work, money, pricing, auth, privacy or external commitments: block for human approval).
+6. **Verification is independent and machine-first.** The agent that writes code, research or a task never grades its own work. Routine work carries automated checks (`verify:auto`) and closes with a recorded verification receipt. Human review (`verify:human`) is reserved for Tier 2 choices and observable taste exit tests.
+7. **Exit tests close milestones.** Automated milestones close when their machine checks pass. Human-gated milestones close when a person runs the one-sentence exit test against the live system and sees that it works.
 
 ## Code is part of delivery
 
