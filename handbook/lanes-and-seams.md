@@ -16,7 +16,7 @@ A lane answers two questions at once:
 
 Each lane chooses its own habits: CI shape, changelog format, ADR style, merge rights, and whether it runs an automated software factory at all.
 
-- In a lane that runs a full factory, agents can triage, build, verify, merge, and deploy inside explicit limits.
+- In a lane that runs a full factory, agents triage, build, verify, merge and deploy inside explicit reversibility tiers: Tier 0 (reversible internal work, autonomous), Tier 1 (reversible visible work, ship and log with an independent check and a 7-day overrule window), and Tier 2 (irreversible choices, pricing, security, privacy or external commitments, human approval required).
 - In a lane that keeps merges in human hands, agents follow that repo's `AGENTS.md`, open pull requests, and never merge or deploy client work.
 
 No owner forces a preferred workflow on another owner's lane. Autonomy grows because the boundaries are written down.
